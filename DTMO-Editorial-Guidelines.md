@@ -26,7 +26,6 @@ For longer sentences, consider breaking it up into two sentences or offsetting i
 
 “Your AO will approve your authorization” not “Your authorization will be approved by your AO.”
 
-
 ## Use contractions. 
 
 Such as can’t and won’t (instead of cannot or will not). Contractions reinforce our approachable voice. It’s important to speak how our users speaks, to help with understanding and readability. 
@@ -43,7 +42,6 @@ Include a short, plain-language summary to go along with any technical terms, ev
 
 Acronyms can be confusing and jarring, so write out the full name in the first reference with the abbreviation in parentheses. In subsequent references on the page, you can just refer to the acronym. 
 
-
 ## Use pronouns. 
 
 The user is “you.” Addressing the user as “you” instead of in third person (ie “the traveler”) whenever possible can help empower them to complete the task. 
@@ -52,7 +50,9 @@ The user is “you.” Addressing the user as “you” instead of in third pers
 
 Headings and subheadings are your friends! They should help explain the key takeaways on the page. Be specific and use key terms to help users scan the page. More general headings (such as “FAQ”) may seem appealing, but they aren’t as helpful when a user is trying to locate information. 
 
-## Headings shouldn’t be full sentences, but rather short phrases that pinpoint the main idea of the section. Don’t use final punctuation in headings, except where a question mark is appropriate. 
+## Headings shouldn’t be full sentences. 
+
+Use rather short phrases that pinpoint the main idea of the section. Don’t use final punctuation in headings, except where a question mark is appropriate. 
 
 ## Use bullets and numbered lists. 
 
@@ -62,10 +62,13 @@ Lists are a great way to organize information and make the page more scannable a
 
 When linking to another webpage or resource, hyperlink the most important keywords instead of just saying “read more” to give the user more context about what they’re clicking on. A long list of “read more” links doesn’t differentiate one from another link, especially when a user is vision-impaired and has to use a screen reader. 
 
-## Use exclamation points very sparingly. Exclamation points, though fun sometimes, can come across as disingenuous, condescending, or even out of place in DTMO web content. 
+## Use exclamation points very sparingly. 
 
-## Sentence case vs title case. Sentence case is when you only capitalize the first word of a phrase (ie Creating a voucher). Title case is when you capitalize every word, except articles and prepositions (ie Creating a Voucher). 
+Exclamation points, though fun sometimes, can come across as disingenuous, condescending, or even out of place in DTMO web content. 
 
-## Use sentence case for: Headings, subheadings, calls to action. 
+## Sentence case vs title case. 
 
-## Use title case for: Titles, global navigation, and side navigation (left sidebar) 
+Sentence case is when you only capitalize the first word of a phrase (ie Creating a voucher). Title case is when you capitalize every word, except articles and prepositions (ie Creating a Voucher). 
+
+- Use sentence case for: Headings, subheadings, calls to action. 
+- Use title case for: Titles, global navigation, and side navigation (left sidebar) 
