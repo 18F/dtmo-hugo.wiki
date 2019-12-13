@@ -70,5 +70,14 @@ Exclamation points, though fun sometimes, can come across as disingenuous, conde
 
 Sentence case is when you only capitalize the first word of a phrase (ie Creating a voucher). Title case is when you capitalize every word, except articles and prepositions (ie Creating a Voucher). 
 
-- Use sentence case for: Headings, subheadings, calls to action. 
-- Use title case for: Titles, global navigation, and side navigation (left sidebar) 
+Use sentence case for:
+
+- Headings
+- Subheadings
+- Calls to action
+
+Use title case for:
+
+- Titles
+- Global navigation 
+- Side navigation (left sidebar) 
