@@ -34,9 +34,9 @@ Such as can’t and won’t (instead of cannot or will not). Contractions reinfo
 
 By using keywords your users are already familiar with, you’ll help them understand the content and help optimize content in search results.
 
-## Don’t assume the user knows special terms or acronyms
+## Define special terms 
 
-Include a short, plain-language summary to go along with any technical terms, even if you think it’s pretty obvious (ie TDY or Constructed Travel). 
+Include a short, plain-language summary to go along with any technical terms even if you think it’s pretty obvious what they mean (ie TDY or Constructed Travel). 
 
 ## Spell out acronyms
 
@@ -50,7 +50,7 @@ The user is “you.” Addressing the user as “you” instead of in third pers
 
 Headings and subheadings are your friends! They should help explain the key takeaways on the page. Be specific and use key terms to help users scan the page. More general headings (such as “FAQ”) may seem appealing, but they aren’t as helpful when a user is trying to locate information. 
 
-## Headings shouldn’t be full sentences
+## Headings should be short phrases, not full sentences 
 
 Use rather short phrases that pinpoint the main idea of the section. Don’t use final punctuation in headings, except where a question mark is appropriate. 
 
@@ -58,11 +58,11 @@ Use rather short phrases that pinpoint the main idea of the section. Don’t use
 
 Lists are a great way to organize information and make the page more scannable and readable. Numbered lists guide users through steps when completing a task. 
 
-## Use key words in hyperlinks
+## Use keywords in hyperlinks
 
 When hyperlinking to another webpage or resource, use the most important keywords instead of just saying “read more” to give the user more context about what they’re clicking on. A long list of “read more” links doesn’t differentiate one link from another, especially when a user is vision-impaired and has to use a screen reader. 
 
-## Use exclamation points very sparingly
+## Use exclamation points sparingly
 
 Exclamation points, though fun sometimes, can come across as disingenuous, condescending, or even out of place in DTMO web content. 
 
