@@ -7,4 +7,4 @@ Here are some things you'll find here:
 - Editorial Guidelines 
 - Page Template Guidance 
 
-_Please add to the list as you create more materials!_
+_Please add to the list as you create more pages!_
