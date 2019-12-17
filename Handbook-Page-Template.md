@@ -8,6 +8,10 @@ Briefly define the topic in lay terms in 1-2 sentences. You may need to define t
 
 Example: `"Constructed travel is when you'd prefer to use your own car for official travel instead of using what your Authorizing Official (AO) has authorized you to use. For example, the AO authorized you to use commercial air, but you want to drive your own car to get to your destination instead."`
 
+{{% alert heading="You may need to validate your profile first" type="warning" %}}
+You may see the `Profile Validation` screen open in DTS before you can create an authorization if: a) this is your first time using DTS, b) it’s been over 30 days since you last validated your profile, or c) your Travel Card is about to expire or already expired. Confirm or update your information, then select `Update Personal Information`.
+{{% /alert %}}
+
 Body Content
 
 For most handbook pages, this is an overview of how to complete the task in DTS with step by step instructions. Link to documents and YouTube videos that go into more detail and provide visuals for how to do the thing (you don't need to go into that much detail here). 
