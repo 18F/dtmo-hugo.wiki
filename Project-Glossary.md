@@ -1,0 +1,13 @@
+**Federalist** is a tool for easily deploying static websites to Cloud.gov. Once Federalist knows about a Github repository hosting a site, it watches for changes to the code and then deploys a new version of the site after every commit.
+
+**Git** is a kind of tool known as a version control system used to keep track of the history of changes made to files—usually code. The templates for the site live in Git, as does the content. Git lets developers change code knowing that any buggy code can be quickly rolled back. New features can be developed in separate branches and can undergo full testing and quality assurance before making their way to the master branch and to production servers.
+
+**Github** is a hosting provider for git repositories that allows users to manage, view, and edit code through a web application. Github puts all of the power of git into a relatively user-friendly interface, allowing non-developers to interact with content stored in git.
+
+**Hugo** is the static site generator powering the DTMO site. It transforms the markdown-formatted content into HTML, and applies the appropriate template as specified in the front-matter for the page. Hugo is written in Go, a low-level systems programming language developed at Google, and is incredibly fast at completing builds.
+
+**Markdown** is a simple, plain-text alternative to HTML for formatting web content. Using a handful of well-placed brackets, asterisks, and octothorpes (aka hashtags #️⃣👋), one can use markdown to add links, bold or italic text, headings, and more without having to write any HTML.
+
+**A Static site generator** is a tool for creating static websites from templates applied to content. The term “static” connotes the lack of a backend database and definitely does not mean that there can be no interactivity to sites made using these technologies. A static site is perfectly capable of including JavaScript code that allows for rich user interfaces, as well as interaction with APIs that allow for much the same kinds of features that have historically necessitated server-side databases.
+
+**United States Web Design System (USWDS)** is a set of components (HTML/CSS/JS), templates, and utilities developed and maintained within GSA to help create a standardized look & feel for government websites, while also making it simple to build attractive, accessible sites in accordance with web standards and best practices. The DTMO site is built with a Hugo theme that includes USWDS.
