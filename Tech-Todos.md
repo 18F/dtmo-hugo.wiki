@@ -1,0 +1,3 @@
+These are some suggested next steps for improving the site's infrastructure:
+
+- [ ] **Upgrade Hugo.** The the site is currently running on version `0.59.0 (extended)` of Hugo. Sometime during the brief period of 18F's development of the new site, Hugo [deprecated the markdown parser](https://github.com/gohugoio/hugo/issues/6487) that had been in use. This broke the shortcodes used to implement various USWDS components. There appear to be a number of regressions in Hugo related to this change, so the best course of action is likely to hold off until these bugs are worked out before upgrading to a more recent version of Hugo. 
