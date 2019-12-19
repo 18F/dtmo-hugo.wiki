@@ -2,7 +2,47 @@ List of Murals leveraged in the DTMO E&I Engagement 10/2019 – 01/2020
 
 ---
 
+### Roadmap
+* Vision, Objectives, Milestones and Initiatives prioritized to improve the Traveler experience with DTMO.
+* Updated _**12/19**_
+* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1571689863769/be4a1e5ed409e3376eb8f2feb432f632c5a746a8)
+
 ### Information Architecture (IA) + Template Components 
 * Maps a content structure for the DTMO Site (focused mostly on the Traveler Handbook)
-* [Link](https://app.mural.co/t/gsa6/m/gsa6/1573147671239/de1a28d984b99f14254b475375967cc5bec61347)
 * Updated _**12/19**_
+* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1573147671239/de1a28d984b99f14254b475375967cc5bec61347)
+
+### 18F E&I Engagement Prioritization 
+* Deliverables prioritized for 18F E&I Engagement
+* Updated _**12/19**_
+* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1575925501082/282b2068b64b083531bcfce185d781e9851b9d02)
+
+### Sitemap Audit (11/2019 - Current State)
+* Leveraged to understand the current IA and Content
+* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1572536216198/2d79ad1df44addaed6bd4febb1afc1884f0b876d)
+
+### Visual Design Analysis
+* Evaluate how some key sites/pages are styled within DOD, USWDS and DTMO
+* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1573468742333/fde2d3185b2ee48b07b435d9b2622fa1668b3f41)
+
+### Template for Breaking Down an Epic (from PM Training with Nina)
+* Breaking down an EPic in Features, steps, stories and releases + Breaking down a problem to a vision/ideas
+* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1575565627740/756104213fd12077f618f858a4e1eb36bb0bae67)
+
+### Key User Flows, Gaps in Knowledge and Solution Sketches
+* After prioritizing key use cases for Travelers, these are initial user flows + some solution sketching
+* [Per Diem Lookup](https://app.mural.co/t/gsa6/m/gsa6/1571240970916/c704ae5134272abd4ab58d3b2e58ab72c1fb21ef)
+* [Allowances](https://app.mural.co/t/gsa6/m/gsa6/1571321577964/db90d25bcecfc77d03fa008118b37ec51ca61cfe)
+* [GTCC Emergencies](https://app.mural.co/t/gsa6/m/gsa6/1571257680250/e2e725bd5bb45dc7bb22fe9642276831c872bf1f)
+* [Constructed Travel + Solution Sketching](https://app.mural.co/t/gsa6/m/gsa6/1571925373364/15fc6fecf5e5472d3f6b9e203c09f3364f2b41d2)
+* [Travel Admin Reference Materials + Solution Sketching](https://app.mural.co/t/gsa6/m/gsa6/1571671762520/87f7fb10901d4284d2a6f106c1c97aaade9e2555)
+
+### V2 Design Studios (testing an alternative workshop to Solution Sketching)
+* Instead of solution sketching an interface, this exercise was created to help team members generate hypotheses and tests (which would then help our team prioritize deliverables)
+* [Room 1](https://app.mural.co/t/gsa6/m/gsa6/1572639697434/736dd3a66be741a2f1fac70a7a011aa028d4aa8f)
+* [Room 2](https://app.mural.co/t/gsa6/m/gsa6/1572627826886/b405bce7fee9024037cb565ea311256eff19108d)
+
+### 18F On-site Stickies Archives
+* Transcribing stickies posted from on-site activities
+* [Kickoff, 10/7-8](https://app.mural.co/t/gsa6/m/gsa6/1570710401663/725bb59c4fde5246e624d708aabcb68a37b4811b)
+* [Final Worksessions, 12/10-11](https://app.mural.co/t/gsa6/m/gsa6/1576252581685/c4937ad1afee5045b8e256f12e5de8b161a87b53)
