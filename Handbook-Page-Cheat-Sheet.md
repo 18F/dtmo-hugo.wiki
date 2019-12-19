@@ -1,20 +1,28 @@
+---
+title: 'Title goes here'
+description: 'One-sentence description of the page here. You can pull it directly from the core content.'
+lastmod: 2019-12-09
+layout: 'handbook'
+---
 
 
 # Title 
-Every page needs a title! Keep it short and simple. Aim for no more than 40 characters, otherwise the title will hog up more than two lines in the side navigation. 
+Every page needs a title! Keep it short and simple. Aim for no more than 40 characters, otherwise the title will hog up more than two lines in the side navigation (and we don't want that). 
 
 Examples: `How to Book Lodging`, `Government Travel Charge Card (GTCC)`, or `Travel Programs`. 
 
 ## Brief definition 
-Briefly define the topic in lay terms in 1-2 sentences. You may need to define the terms in the title (not everyone knows what terms like TDY and constructed travel actually mean.) 
+Briefly define the topic in lay terms in 1-2 sentences. You may even need to define the terms used in the title (ie TDY or constructed travel) since not everyone knows what these terms mean even if they've heard them before.  
 
-Example: `"Constructed travel is when you'd prefer to take a different transportation mode for official travel (ie rental car or rail) from what your Authorizing Official (AO) has authorized you to use (ie commercial air).`
+Example: `"Constructed travel is when you'd prefer to take a different mode of transportation (ie rental car or rail) from what your Authorizing Official (AO) authorized you to take (ie commercial air).`
 
 ## Critical timely info
 
 {{% alert heading="You may need to validate your profile first" type="warning" %}}
-Here's the short code for the alert box.
+Here's the short code for the alert box which is another 1-2 sentences on critical, timely info.
 {{% /alert %}}
+
+Example: `You'll need to fill out a Constructed Travel Worksheet (CTW) in DTS _only if_ you plan to drive your personal vehicle 400 miles or more for a one-way trip.  If you're driving under 400 miles, you don't need to fill out the CTW.'
 
 ## Body Content
 
