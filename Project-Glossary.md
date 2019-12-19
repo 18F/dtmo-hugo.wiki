@@ -6,7 +6,7 @@
 
 **Hugo** is the static site generator powering the DTMO site. It transforms the markdown-formatted content into HTML, and applies the appropriate template as specified in the front-matter for the page. Hugo is written in Go, a low-level systems programming language developed at Google, and is incredibly fast at completing builds.
 
-**Markdown** is a simple, plain-text alternative to HTML for formatting web content. Using a handful of well-placed brackets, asterisks, and octothorpes (aka hashtags #️⃣👋), one can use markdown to add links, bold or italic text, headings, and more without having to write any HTML.
+**Markdown** is a simple, plain-text alternative to HTML for formatting web content. Using a handful of well-placed brackets, asterisks, and octothorpes (aka hashtags: #), one can use markdown to add links, bold or italic text, headings, and more without having to write any HTML.
 
 **A Static site generator** is a tool for creating static websites from templates applied to content. The term “static” connotes the lack of a backend database and definitely does not mean that there can be no interactivity to sites made using these technologies. A static site is perfectly capable of including JavaScript code that allows for rich user interfaces, as well as interaction with APIs that allow for much the same kinds of features that have historically necessitated server-side databases.
 
