@@ -1,12 +1,14 @@
+
+
 # Title 
-Every page needs a title! Keep it short and simple. Ideally no more than TK characters. 
+Every page needs a title! Keep it short and simple. Aim for no more than 40 characters, otherwise the title will hog up more than two lines in the side navigation. 
 
 Examples: `How to Book Lodging`, `Government Travel Charge Card (GTCC)`, or `Travel Programs`. 
 
 ## Brief definition 
-Briefly define the topic in lay terms in 1-2 sentences. You may need to define the terms used in the title (ie define constructed travel and TDY since not everyone knows what these terms mean.) 
+Briefly define the topic in lay terms in 1-2 sentences. You may need to define the terms in the title (not everyone knows what terms like TDY and constructed travel actually mean.) 
 
-Example: `"Constructed travel is when you'd prefer to use your own car for official travel instead of using what your Authorizing Official (AO) has authorized you to use. For example, the AO authorized you to use commercial air, but you want to drive your own car to get to your destination instead."`
+Example: `"Constructed travel is when you'd prefer to take a different transportation mode for official travel (ie rental car or rail) from what your Authorizing Official (AO) has authorized you to use (ie commercial air).`
 
 ## Critical timely info
 
@@ -16,24 +18,36 @@ Here's the short code for the alert box.
 
 ## Body Content
 
-For most handbook pages, this is a step-by-step overview of how to complete a task in DTS. 
+1. For most handbook pages, this is a step-by-step overview of how to complete a task in DTS. 
 
-It doesn't need to cover every detail or use case. Instead link to other DTMO documents and YouTube videos that go into more detail and provide visuals for how to complete the task. 
+2. It doesn't need to cover every detail. 
 
-You can also include info on who to contact for help.
+3. Instead link out to other DTMO documents or videos that go into more detail or provide visuals for how to complete the task. 
 
-For example `The TAC can be reached at 1-888-Help1Go (888-435-7146) or by submitting a help desk ticket through the Tickets section of Travel Explorer (TraX).`
+4. You can also include info here on who to contact for help.
 
 ### Policy info
 
-For example: `See Joint Travel Regulations (JTR) para. 020209" [citation would ideally hyperlink to the cited section of the JTR]`
+This gives you the policy snippet that applies to the topic on the page along with the governing document (JTR in many cases) and a citation of where in the document it can be found. 
+
+For example: `You can use your preferred transportation mode but the AO also has the right to limit your reimbursement if your preferred mode is more expensive. Constructed travel lets the AO compare the true costs of the same trip using different modes of transportation. [JTR, Ch. 2, Par. 020210 Privately Owned Vehicles]
+`
 
 ### Related docs
 
-These are links to other DTMO webpages on related topics. No more than 3 related links is ideal. Ask yourself: what three other topics are most related to this page?
+These are links to related PDFs and any other documents, but mostly PDFs that go into more detail on the topic. 
 
-For example: `On the Dining handbook page, you could link to: GTCC, Lodging, and Per Diem.`
+### Related pages
 
-### Related docs
+These are links to related DTMO webpages. No more than three related links is ideal. Ask yourself: what three other topics are most related to this page?
 
+For example: `On the Dining handbook page, you might link to: GTCC (Government Travel Charge Card), Lodging, and Per Diem.`
+
+### Related and required training
+
+These are links to related and required trainings, most likely in TRAX. 
+
+### Last updated
+
+Update the date in the metadata at the top so this date automatically appears. 
 
