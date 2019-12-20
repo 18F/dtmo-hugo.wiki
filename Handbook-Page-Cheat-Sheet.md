@@ -6,7 +6,7 @@ description: 'One-sentence description. Pull it directly from the core content.'
 lastmod: 2019-12-09 (update this date every time you update the page)
 layout: 'content' 
 ---
-**This is the front matter. It's only visible on the backend. Ignore the three backticks when copying over.**
+**This is the front matter. It's only visible on the backend. Ignore the backticks on the backend.**
 ```
 
 # Title 
