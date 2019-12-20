@@ -1,10 +1,10 @@
-## You have two options when creating a landing page. 
+## You have two options when creating a landing page.
 
 1) You can let the machine automatically create one, similar to the [TK page](link here). 
 
 2) You can manually create one yourself, similar to the [Booking TDY Travel](https://cg-3e146be5-f84c-43bb-a22a-597f44ab2c26.app.cloud.gov/preview/18f/dtmo-hugo/create-uswds-theme/handbook/travel-tdy/) landing page.
 
-## 1. How to machine-generate a landing page
+## 1. How to automatically generate a landing page
 
 1) Create a file in the landing page's folder and name it `_index.md.` 
 
