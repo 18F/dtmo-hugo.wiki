@@ -1,10 +1,13 @@
+## This is the front matter
+
+```
 ---
 title: 'Title goes here'
-description: 'One-sentence description of the page here. You can pull it directly from the core content.'
-lastmod: 2019-12-09
-layout: 'handbook'
+description: 'One-sentence description of the page here. You can pull it directly from the brief description in the core content.'
+lastmod: 2019-12-09 _update this date every time the page is entered_
+layout: 'handbook' _update this with the type of page you're creating_
 ---
-
+```
 
 # Title 
 Every page needs a title! Keep it short and simple. Aim for no more than 40 characters, otherwise the title will hog up more than two lines in the side navigation (and we don't want that). 
@@ -57,5 +60,5 @@ These are links to related and required trainings, most likely in TRAX.
 
 ### Last updated
 
-Update the date in the metadata at the top so this date automatically appears. 
+Update the date in the front matter up top so this date automagically appears on the page. 
 
