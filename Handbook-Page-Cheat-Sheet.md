@@ -1,11 +1,11 @@
-## This is the front matter
 
 ```
 ---
 title: 'Title goes here'
 description: 'One-sentence description of the page here. You can pull it directly from the brief description in the core content.'
-lastmod: 2019-12-09 _update this date every time the page is entered_
-layout: 'handbook' _update this with the type of page you're creating_
+lastmod: 2019-12-09 (update this date every time the page is entered)
+layout: 'handbook' (update this with the type of page you're creating)
+**ignore the three backticks when you're copying this over**
 ---
 ```
 
