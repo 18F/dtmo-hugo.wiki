@@ -14,10 +14,26 @@ Every page needs a title! Keep it short and simple. Aim for no more than 40 char
 
 Examples: `How to Book Lodging`, `Government Travel Charge Card (GTCC)`, or `Travel Programs`. 
 
+# Colin Making a Mess – Title 
+**Character Limit: 40 Characters or Less**
+Every page needs a title! Keep it short and simple, otherwise the title will hog up more than two lines in the side navigation (and we don't want that).
+
+Examples:
+* `How to Book Lodging`
+* `Government Travel Charge Card (GTCC)`
+* `Travel Programs`. 
+
 ## Brief definition 
 Briefly define the topic in lay terms in 1-2 sentences. You may need to define the terms in the title (ie TDY or constructed travel) since not everyone knows what they mean (even if they've heard them before).  
 
-Example: `"Constructed travel is when you'd prefer to take a different mode of transportation (ie rental car or rail) from what your Authorizing Official (AO) authorized you to take (ie commercial air).`
+Example: `Constructed travel is when you'd prefer to take a different mode of transportation (ie rental car or rail) from what your Authorizing Official (AO) authorized you to take (ie commercial air).`
+
+# Colin Making a Mess – Brief definition  
+**Character Limit: 1-2 sentences / XX words per sentence **
+* Briefly define the topic in lay terms. 
+* Consider defining the acronyms or terms in the title (ie TDY or constructed travel) since not everyone knows what they mean (even if they've heard them before).
+
+Example: `Constructed travel is when you'd prefer to take a different mode of transportation (ie rental car or rail) from what your Authorizing Official (AO) authorized you to take (ie commercial air).`
 
 ## Critical timely info
 
