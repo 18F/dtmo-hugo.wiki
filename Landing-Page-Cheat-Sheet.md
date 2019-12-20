@@ -20,7 +20,7 @@ description: This is where you'll find information on how to book flights, rail 
 
 - `title` is the tile of your page
 - `layout` should be `landingpage` 
-- `description` is an optional description that will appear on this page as well as on its parent pages 
+- `description` is an optional description that will appear on this page as well as on its parent page
 
 
 ## 2. How to manually create a landing page
