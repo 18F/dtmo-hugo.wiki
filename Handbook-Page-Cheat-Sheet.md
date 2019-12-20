@@ -28,7 +28,7 @@ Briefly define the topic in lay terms in 1-2 sentences. You may need to define t
 
 Example: `Constructed travel is when you'd prefer to take a different mode of transportation (ie rental car or rail) from what your Authorizing Official (AO) authorized you to take (ie commercial air).`
 
-# Colin Making a Mess – Brief definition  
+## Colin Making a Mess – Brief definition  
 **Character Limit: 1-2 sentences / XX words per sentence** <br/>
 * Briefly define the topic in lay terms. 
 * Consider defining the acronyms or terms in the title (ie TDY or constructed travel) since not everyone knows what they mean (even if they've heard them before).
