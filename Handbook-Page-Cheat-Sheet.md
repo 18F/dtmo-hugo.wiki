@@ -14,22 +14,18 @@ layout: 'content' (this is the type of page you're creating, i.e. landing page o
 * Every page needs a title! 
 * Keep it short and simple, otherwise the title will hog up more than two lines in the side navigation (and we don't want that).
 
-```
-Examples:
-* How to Book Lodging
-* Temporary Duty Travel (TDY)
-* Government Travel Charge Card (GTCC)
-
-```
+`
+Examples: How to Book Lodging, Temporary Duty Travel (TDY), and Government Travel Charge Card (GTCC)
+`
 
 ## Brief definition  
 **Character limit: 1-2 sentences / 20 words or fewer per sentence** <br/>
 * Briefly define the topic in lay terms. 
 * Consider defining the acronyms or terms in the title (ie TDY or constructed travel) since not everyone knows what they mean, even if they've heard them before.
 
-```
+`
 Example: Constructed travel is when you'd prefer to take a different mode of transportation (ie rental car or rail) from what your Authorizing Official (AO) authorized you to take (ie commercial air).
-```
+`
 
 
 ## Critical timely info
