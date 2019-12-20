@@ -2,9 +2,9 @@
 ```
 ---
 title: 'Title goes here'
-description: 'One-sentence description. You can pull it directly from the core content.'
+description: 'One-sentence description. Pull it directly from the core content.'
 lastmod: 2019-12-09 (update this date every time you update the page)
-layout: 'content' (this is the type of page you're creating, i.e. landing page or content)
+layout: 'content' 
 ---
 **This is the front matter. It's only visible on the backend. Ignore the three backticks when copying over.**
 ```
