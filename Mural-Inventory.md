@@ -10,7 +10,8 @@ List of Murals leveraged in the DTMO E&I Engagement 10/2019 – 01/2020
 ### Information Architecture (IA) + Template Components 
 * Maps a content structure for the DTMO Site (focused mostly on the Traveler Handbook)
 * Updated _**12/19**_
-* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1573147671239/de1a28d984b99f14254b475375967cc5bec61347)
+* [V2](https://app.mural.co/t/gsa6/m/gsa6/1573147671239/de1a28d984b99f14254b475375967cc5bec61347)
+* [V1](https://app.mural.co/t/gsa6/m/gsa6/1576851126800/70df7b0cf1bb11457d6a154229e8894df7897a64)
 
 ### User Journey Maps – Traveler + Travel Admin 
 * Journey Map based on initial research of key traveler and travel admin experiences
