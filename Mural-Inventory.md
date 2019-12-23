@@ -42,6 +42,7 @@ List of Murals leveraged in the DTMO E&I Engagement 10/2019 – 01/2020
 * [GTCC Emergencies](https://app.mural.co/t/gsa6/m/gsa6/1571257680250/e2e725bd5bb45dc7bb22fe9642276831c872bf1f)
 * [Constructed Travel + Solution Sketching](https://app.mural.co/t/gsa6/m/gsa6/1571925373364/15fc6fecf5e5472d3f6b9e203c09f3364f2b41d2)
 * [Travel Admin Reference Materials + Solution Sketching](https://app.mural.co/t/gsa6/m/gsa6/1571671762520/87f7fb10901d4284d2a6f106c1c97aaade9e2555)
+* [Cancelled Flight](https://app.mural.co/t/gsa6/m/gsa6/1571331331361/d8c901fe359805efaca2938e5fffcecfa306a471)
 
 ### V2 Design Studios (testing an alternative workshop to Solution Sketching)
 * Instead of solution sketching an interface, this exercise was created to help team members generate hypotheses and tests (which would then help our team prioritize deliverables)
