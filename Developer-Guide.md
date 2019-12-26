@@ -96,7 +96,7 @@ Hugo's Page Bundles provide a convenient way of sharing assets between related p
 
 #### Navigation
 
-TK
+The DTMO site uses two different types of navigation. The main navigation uses [Hugo's menu system](https://gohugo.io/content-management/menus/) and is specified in the site's main `config.toml` file. By contrast, the sidebar navigation is based almost entirely on the organization of the content in the filesystem using [content sections](https://gohugo.io/content-management/sections/). The only aspect of the sidebar that is not determined by the filesystem structure is the order of the nav items which respects the same [weight-based ordering](https://gohugo.io/content-management/menus/) as the main nav.
 
 ### Themes
 
