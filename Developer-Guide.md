@@ -33,9 +33,15 @@ The above are the only configuration options currently in use on the site, but t
 
 #### Templates
 
-Hugo uses [Go's templating language](https://golang.org/pkg/text/template/) to programmatically insert and manipulate text in templates. Template files still just use the `.html` extension. Working with Go templates is pretty straightforward if you've used any other templating language (like Twig or ColdFusion).
+Hugo uses [Go's templating language](https://golang.org/pkg/text/template/) to programmatically insert and manipulate text in templates. Template files still just use the `.html` extension. Working with Go templates is pretty straightforward if you've used any other templating language (like Twig or ColdFusion). Every page under `/content` must have a template applied to it in order for it to render (unless the template has the same name as the content file, like `index.html` and `index.md`—this is obviously a special case). Specify the template to be applied in the front matter like so:
 
-This is a snippet from `/templates/index.html`:
+```yaml
+layout: "content"
+``` 
+
+…which will apply the `/layouts/_default/content.html` template.
+
+This is a snippet from `/templates/index.html` which we will walk through in some detail just to see how all of the parts of the templating system fit together:
 
 ```html
 {{ define "main" }}
@@ -53,7 +59,27 @@ This is a snippet from `/templates/index.html`:
  </section>
 ```
 
-The first line (`define "main"`) is a directive that indicates it is the main content block in the template. It should be noted that some template tags, like `define` require a closing `{{ end }}` tag which you can see at the end of the full `/templates/index.html`. If a tag needs an `end` and you forget to include it, the template will not compile, and the build will fail.
+The first line (`define "main"`) is a directive that indicates it is the main content block in the template. This corresponds to this line in `/layouts/_default/baseof.html`:
+
+```go
+{{- block "main" . -}}{{ end }}
+```
+
+Anything inside the block delimited by `{{ define "main"}}` and `{{ end }}` will fill that space in the `baseof.html` template.
+
+As an aside, some template tags, like `block`, require a closing `{{ end }}` tag (`define` also requires an `end` which you can see at the end of the full `/templates/index.html`). If a tag needs an `end` and you forget to include it, the template will not compile, and the Hugo build will fail.
+
+Returning to the template snippet, `{{ .Content }}` is the slot where any body content will go. In the corresponding `/content/index.md` file, anything that comes after the front matter will go into this space. There are several more template variables included in the snippet, such as `.Params.hero.heading` and `.Params.hero.callout`, etc. These correspond to the following values in the front matter of `index.md`:  
+
+```yaml
+hero:
+   heading: Lorem Ipusm
+   callout: Donec tempus justo vel maximus.
+   explanation: Vivamus eu nunc nec nisl pellentesque bibendum. Sed sed aliquam mi. Cras tristique lobortis.
+   ctaBtn: Learn more
+```
+
+Note that each one of these variables in the template is invoked via `Params`. Any variable you create in the front matter will live in `.Params`. Aside from a handful of special variables Hugo knows about (i.e. `.Content`, `.Site`, `.Title`, etc.), even most Hugo-specific variables are scoped to `.Params`.
 
 ##### Partials
 
