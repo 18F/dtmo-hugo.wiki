@@ -17,6 +17,60 @@ Hugo is the static-site generator used to build the DTMO site. While the vast ma
 
 This is not to say there are not trade-offs involved with choosing Hugo. Because it ships as a binary, Hugo does not support plug-ins. Jekyll's strong plug-in ecosystem and existing [USWDS theme](https://github.com/18F/uswds-jekyll) were big points in favor of Jekyll, but in the end Hugo's performance was the decisive factor. Hugo also ships with some built-in features that exist only as plug-ins for Jekyll, and Hugo's functionality will be sufficient for the DTMO site's needs.
 
+### Building with Hugo
+
+A full explanation of how Hugo works is beyond the scope of this document and would be redundant given [Hugo's extensive documentation](https://gohugo.io/documentation/). However, there are few basics that it may be helpful to explain here as well as some implementation details to highlight.
+
+#### Configuration
+
+The main site configuration is handled at the project root in `config.toml`. That file specifies basic details such as:
+
+* the site's base URL and title, which thereby become available to use in templates
+* the theme
+* the main navigation
+
+The above are the only configuration options currently in use on the site, but there are [many more](https://gohugo.io/getting-started/configuration/) that can be set.
+
+#### Templates
+
+Hugo uses [Go's templating language](https://golang.org/pkg/text/template/) to programmatically insert and manipulate text in templates. Template files still just use the `.html` extension. Working with Go templates is pretty straightforward if you've used any other templating language (like Twig or ColdFusion).
+
+This is a snippet from `/templates/index.html`:
+
+```html
+{{ define "main" }}
+<main id="main-content">
+   {{ .Content }}
+   <section class="usa-hero">
+   <div class="grid-container">
+     <div class="usa-hero__callout">
+       <h1 class="usa-hero__heading">
+         <span class="usa-hero__heading--alt">{{ .Params.hero.heading }}</span>
+         {{ .Params.hero.callout }}
+       </h1>{{ .Params.hero.explanation }}<a class="usa-button" href="javascript:void(0)">{{ .Params.hero.ctaBtn }}</a>
+     </div>
+   </div>
+ </section>
+```
+
+The first line (`define "main"`) is a directive that indicates it is the main content block in the template. It should be noted that some template tags, like `define` require a closing `{{ end }}` tag which you can see at the end of the full `/templates/index.html`. If a tag needs an `end` and you forget to include it, the template will not compile, and the build will fail.
+
+##### Partials
+
+TK
+
+##### Page Bundles
+
+Hugo's Page Bundles provide a convenient way of sharing assets between related pages. A page bundle is just a directory with one or more pages in it as well as any assets used by the page(s). The kitchen sink page is an example of a page bundle. Within the `/content/kitchen-sink/` directory, there is a `index.md` file which contains the page's content and metadata. In that directory is also a single image file (`pup-on-a-pillow.jpg`) referenced within the page. Because the image is in the page bundle, its path is just relative to the page with which it shares a folder (`<img src="pup-on-a-pillow.jpg">`). This is a convenient way to organize assets that are only used by a single page or by multiple pages that are siblings of one another. For assets that are used in multiple pages throughout the site, it may be better to keep them in the `assets` directory. You can find more info about page bundles in the [Hugo docs](https://gohugo.io/content-management/page-bundles/).
+
+#### Navigation
+
+TK
+
+#### Shortcodes
+
+TK
+
 ### Themes
 
 The theme for the site is the `uswds-dtmo` theme, which lives in the repo under `/themes/uswds-dtmo`. It is essentially just the stock USWDS styles and scripts as a Hugo theme. Any DTMO-specific styles or templates are applied within the site's code rather than the theme. This should ease upgrades to future versions of USWDS.
