@@ -9,7 +9,13 @@ Welcome to your new tech stack! Here are some resources to help you get up and r
 
 ## Hugo and Static HTML sites
 
-* Hugo
+The DTMO site is entirely static HTML/CSS/JS with no back-end database. Content is stored in markdown files, making it easily editable by non-technical users, and then compiled into HTML templates and deployed to cloud.gov through Federalist. In addition to supporting this simple publishing workflow, static sites can be faster, and more secure than database-backed sites, among other advantages.
+
+### Hugo
+
+Hugo is the static-site generator used to build the DTMO site. While the vast majority of sites hosted on Federalist are built using Jekyll, Hugo which ships as a compiled binary (originally written in Go) is orders of magnitude faster than Jekyll which runs as interpreted Ruby. For a site with as many pages as DTMO, Jekyll's performance may become intolerable, hence the decision to move ahead with Hugo.
+
+This is not to say there are not trade-offs involved with choosing Hugo. Because it ships as a binary, Hugo does not support plug-ins. Jekyll's strong plug-in ecosystem and existing [USWDS theme](https://github.com/18F/uswds-jekyll) were big points in favor of Jekyll, but in the end Hugo's performance was the decisive factor. Hugo also ships with some built-in features that exist only as plug-ins for Jekyll, and Hugo's functionality will be sufficient for the DTMO site's needs.
 
 ### Themes
 
