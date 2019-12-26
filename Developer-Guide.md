@@ -81,7 +81,7 @@ hero:
 
 Note that each one of these variables in the template is invoked via `Params`. Any variable you create in the front matter will live in `.Params`. Aside from a handful of special variables Hugo knows about (i.e. `.Content`, `.Site`, `.Title`, etc.), even most Hugo-specific variables are scoped to `.Params`.
 
-##### Partials
+#### Partials
 
 Hugo partials are just mini templates that can be reused throughout the site. Partials are found in `/layouts/partials` and can be included in other templates by calling `{{ partial "partialFilename.html" . }}`. The period is a required argument to the `partial` function which passes in a scope or execution context. In most contexts `.` is sufficient. The `dtmo-hugo` theme has several partials, but the DTMO site code has one for the side nav and for the breadcrumb navigation.
 
@@ -90,7 +90,7 @@ Hugo partials are just mini templates that can be reused throughout the site. Pa
 Shortcodes are analogous to partials, but whereas partials are used in templates, shortcodes are used inside markdown. At the moment, the only custom shortcodes in the DTMO site are implementations of USWDS components. As such, they are part of the theme (in `/themes/dtmo-hugo/layouts/shortcodes/`). You can see all of the currently implemented shortcodes on the Kitchen Sink page. For more on shortcodes, check out the [Hugo docs](https://gohugo.io/content-management/shortcodes/).
 
 
-##### Page Bundles
+#### Page Bundles
 
 Hugo's Page Bundles provide a convenient way of sharing assets between related pages. A page bundle is just a directory with one or more pages in it as well as any assets used by the page(s). The kitchen sink page is an example of a page bundle. Within the `/content/kitchen-sink/` directory, there is a `index.md` file which contains the page's content and metadata. In that directory is also a single image file (`pup-on-a-pillow.jpg`) referenced within the page. Because the image is in the page bundle, its path is just relative to the page with which it shares a folder (`<img src="pup-on-a-pillow.jpg">`). This is a convenient way to organize assets that are only used by a single page or by multiple pages that are siblings of one another. For assets that are used in multiple pages throughout the site, it may be better to keep them in the `assets` directory. You can find more info about page bundles in the [Hugo docs](https://gohugo.io/content-management/page-bundles/).
 
