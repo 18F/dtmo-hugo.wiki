@@ -10,30 +10,34 @@ List of Murals leveraged in the DTMO E&I Engagement 10/2019 – 01/2020
 ### Information Architecture (IA) + Template Components 
 * Maps a content structure for the DTMO Site (focused mostly on the Traveler Handbook)
 * Updated _**12/19**_
-* [V2](https://app.mural.co/t/gsa6/m/gsa6/1573147671239/de1a28d984b99f14254b475375967cc5bec61347)
-* [V1](https://app.mural.co/t/gsa6/m/gsa6/1576851126800/70df7b0cf1bb11457d6a154229e8894df7897a64)
+* **V2**: [Mural](https://app.mural.co/t/gsa6/m/gsa6/1573147671239/de1a28d984b99f14254b475375967cc5bec61347) | 18F Google Drive – TBD | DTMO Google Drive
+* **V1**: [Mural](https://app.mural.co/t/gsa6/m/gsa6/1576851126800/70df7b0cf1bb11457d6a154229e8894df7897a64) | [18F Google Drive](https://drive.google.com/open?id=1nXK3kf0--tO0yDT8FTNfSKkpgEvRL0sm) | DTMO Google Drive – TBD
 
 ### User Journey Maps – Traveler + Travel Admin 
 * Journey Map based on initial research of key traveler and travel admin experiences
 * Updated _**11/19**_
-* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1574166581862/c906ebda1af391bf5a59ab4e6b0e46bc34a9cf89)
+* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1574166581862/c906ebda1af391bf5a59ab4e6b0e46bc34a9cf89) | [18F Google Drive](https://drive.google.com/open?id=1KERsU0Gp2aK97HiVxHUgmuQ6j2zSd0S-) | DTMO Google Drive – TBD
 
 ### 18F E&I Engagement Prioritization 
 * Deliverables prioritized for 18F E&I Engagement
 * Updated _**12/19**_
-* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1575925501082/282b2068b64b083531bcfce185d781e9851b9d02)
+* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1575925501082/282b2068b64b083531bcfce185d781e9851b9d02) | [18F Google Drive](https://drive.google.com/open?id=1-AuF34y0A5mQ_SDHIMWGCMTlZdK-eGxr) | DTMO Google Drive – TBD
 
-### Sitemap Audit (11/2019 - Current State)
+### Sitemap Audit (10/2019 State)
 * Leveraged to understand the current IA and Content
-* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1572536216198/2d79ad1df44addaed6bd4febb1afc1884f0b876d)
+* Current State _**10/19**_
+* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1572536216198/2d79ad1df44addaed6bd4febb1afc1884f0b876d) | [18F Google Drive](https://drive.google.com/open?id=17caaenRq45ujks6v5-RF3K3xHIUYbhtO) | DTMO Google Drive – TBD
 
 ### Visual Design Analysis
 * Evaluate how some key sites/pages are styled within DOD, USWDS and DTMO
-* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1573468742333/fde2d3185b2ee48b07b435d9b2622fa1668b3f41)
+* [Anonymous Link]()
+* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1573468742333/fde2d3185b2ee48b07b435d9b2622fa1668b3f41) | [18F Google Drive](https://drive.google.com/open?id=1ksilu-tN6EPyyucVRXvtMLx2Y9A7ip3u) | DTMO Google Drive – TBD
+
 
 ### Template for Breaking Down an Epic (from PM Training with Nina)
-* Breaking down an EPic in Features, steps, stories and releases + Breaking down a problem to a vision/ideas
-* [Anonymous Link](https://app.mural.co/t/gsa6/m/gsa6/1575565627740/756104213fd12077f618f858a4e1eb36bb0bae67)
+* Breaking down an Epic in Features, steps, stories and releases + Breaking down a problem to a vision/ideas
+* [Mural](https://app.mural.co/t/gsa6/m/gsa6/1575565627740/756104213fd12077f618f858a4e1eb36bb0bae67) | [18F Google Drive](https://drive.google.com/open?id=1Xk1DGJHSJ9gbVbUhewlUdfO8YyJ5RflW) | DTMO Google Drive – TBD
+
 
 ### Key User Flows, Gaps in Knowledge and Solution Sketches
 * After prioritizing key use cases for Travelers, these are initial user flows + some solution sketching
