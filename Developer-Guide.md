@@ -133,6 +133,14 @@ The `uswds-dtmo` theme leverages [Hugo Pipes](https://gohugo.io/hugo-pipes/intro
 
 ## USWDS
 
-* Components
-* Templates
-* Sitemap template info 
+The [US web design system](https://designsystem.digital.gov/) is the basis for the DTMO theme. Most of the ways you'll use the USWDS were covered above in the theme documentation, but here are just a couple of notes about other aspects of using the system.
+
+### Components
+
+The USWDS includes several [components](https://designsystem.digital.gov/components/). Hugo shortcodes for some of these have already been implemented. Depending on user needs, it may be helpful to implement more. When deciding whether to implement a component as a shortcode, consider the usage recommendations in the documentation. These guidelines will help deliver a good experience for all users.
+
+### Templates
+
+The theme templates are based on the [templates](https://designsystem.digital.gov/page-templates/) that ship with the USWDS. If anything looks odd after tweaking the templates, refer to these as a reference. The stock USWDS templates will also be useful as a reference when upgrading to future versions of the USWDS.
+
+For other USWDS-related matters, consult the documentation. If you get stuck or find a bug, you can [raise an issue on Github](https://github.com/uswds/uswds/issues/new) or talk to the team in the [#uswds-public Slack channel](https://chat.18f.gov/).
