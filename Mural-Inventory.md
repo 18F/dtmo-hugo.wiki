@@ -30,7 +30,6 @@ List of Murals leveraged in the DTMO E&I Engagement 10/2019 – 01/2020
 
 ### Visual Design Analysis
 * Evaluate how some key sites/pages are styled within DOD, USWDS and DTMO
-* [Anonymous Link]()
 * [Mural](https://app.mural.co/t/gsa6/m/gsa6/1573468742333/fde2d3185b2ee48b07b435d9b2622fa1668b3f41) | [18F Google Drive](https://drive.google.com/open?id=1ksilu-tN6EPyyucVRXvtMLx2Y9A7ip3u) | DTMO Google Drive – TBD
 
 
