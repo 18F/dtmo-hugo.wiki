@@ -4,8 +4,23 @@ Welcome to your new tech stack! Here are some resources to help you get up and r
 
 ## Federalist, Github, and Deployment
 
-* Federalist
-* Github
+### Federalist
+
+[Federalist](https://federalist.18f.gov/) is a GSA-built solution for continuous deployment of static sites to cloud.gov. Federalist monitors every branch of the Github repo associated with the DTMO site and, on every commit, does the following (among other things—this is a high level overview):
+
+1. Creates a new Docker container to run the site's code
+2. Runs a Hugo build
+3. Deploys the container to cloud.gov
+
+Using Federalist obviates any need to do your own DevOps work. And by building *every* branch of the repo, Federalist makes it trivial to preview new features and content. 
+
+DTMO has purchased an additional support package, so the Federalist team will be available to help with any issues that come up. Federalist also has solid [developer documentation](https://federalist.18f.gov/documentation/) that you should peruse.
+
+### Github
+
+In addition to using Github for its tight integration with Federalist, Github is where DTMO staff will edit content. For most use cases, markdown and Hugo shortcodes should allow non-technical users to do most of the content work. However, you may need to pitch in if a user needs to implement something that needs more complicated markup.
+
+As developers, you are more likely to interact with Github via the git command line interface. However, Github's [issue tracking](https://guides.github.com/features/issues/) and [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)/[code review](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-reviews) workflows are tremendously useful in keeping a sane codebase.
 
 ## Hugo and Static HTML sites
 
@@ -97,6 +112,8 @@ Hugo's Page Bundles provide a convenient way of sharing assets between related p
 #### Navigation
 
 The DTMO site uses two different types of navigation. The main navigation uses [Hugo's menu system](https://gohugo.io/content-management/menus/) and is specified in the site's main `config.toml` file. By contrast, the sidebar navigation is based almost entirely on the organization of the content in the filesystem using [content sections](https://gohugo.io/content-management/sections/). The only aspect of the sidebar that is not determined by the filesystem structure is the order of the nav items which respects the same [weight-based ordering](https://gohugo.io/content-management/menus/) as the main nav.
+
+NB: The landing page template uses the same kind of filesystem traversal as the side nav to list its child pages.
 
 ### Themes
 
