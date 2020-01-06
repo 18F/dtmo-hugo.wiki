@@ -1,5 +1,12 @@
 Welcome to your new tech stack! Here are some notes on the core technologies to help you get up and running with the new tooling.
 
+## Contents
+
+1. [Federalist, Github, and Deployment](#federalist-github-and-deployment)
+2. [Hugo and Static HTML sites](#hugo-and-static-html-sites)
+3. [USWDS](#uswds)
+4. [Set Up a Local Development Environment](#getting-started-with-local-development)
+
 ## Federalist, Github, and Deployment
 
 ### Federalist
@@ -176,7 +183,7 @@ to check out the main branch (add `--mirror` to automatically get [all of the br
 
 This is the directory you where you'll run the Hugo development server. 
 
-### Getting and Running Hugo
+### Set Up a Local Development Environment
 
 Once you have the code, you'll need install Hugo. For the time being, you should get version `0.59.0 (extended)`. You can download a tarball of the binary compiled for your system from Hugo's [releases page](https://github.com/gohugoio/hugo/releases/tag/v0.59.0). But here are direct links for [Windows](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_Windows-64bit.zip), [MacOS](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_macOS-64bit.tar.gz), and [Linux](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_Linux-64bit.tar.gz). (**Note:** These links are all for 64-bit systems. If you need a 32-bit build, or a build for another platform, it should be up there on the release page under "Assets"—just be sure to get the "extended build").
 
