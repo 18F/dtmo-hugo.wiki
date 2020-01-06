@@ -145,9 +145,40 @@ For other USWDS-related matters, consult the documentation. If you get stuck or 
 
 ## Getting Started with Local Development
 
+For development work, it is much easier to work with the code locally on your own machine rather than making all of your changes via the Github web interface. To do this, you just need to 1. clone the site's code repository; and 2. get Hugo running locally.
+
+### Checking out the code
+
+This Guide assumes use of the git command line interface. GUI users should follow whatever workflow their tool provides for interacting with remotes. To get the site's code, you will need to clone it from github. Just run:
+
+```
+git clone https://github.com/18F/dtmo-hugo.git
+```
+
+(**This URL will change as soon as the code is moved over to the DTMO Github organization**)
+
+to check out the main branch (add `--mirror` to automatically get [all of the branches](https://stackoverflow.com/questions/3959924/whats-the-difference-between-git-clone-mirror-and-git-clone-bare) as well. If you don't use `--mirror` you can always get remote branches later with `git checkout --track origin/my-remote-branch-name`). `cd` into that directory. You'll know you're in the right place when you see a directory layout like this:
+
+```
+├── .git
+├── .gitignore
+├── .hugo-version
+├── .prettierignore
+├── README.md
+├── archetypes
+├── assets
+├── config.toml
+├── content
+├── layouts
+├── resources
+└── themes
+```
+
+This is the directory you where you'll run the Hugo development server. 
+
 ### Getting and Running Hugo
 
-You may want to run Hugo on your machine to do your development locally. For the time being, this requires  running version `0.59.0 (extended)`. You can download a tarball of the binary compiled for your system from Hugo's [releases page](https://github.com/gohugoio/hugo/releases/tag/v0.59.0). But here are direct links for [Windows](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_Windows-64bit.zip), [MacOS](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_macOS-64bit.tar.gz), and [Linux](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_Linux-64bit.tar.gz). (**Note:** These links are all for 64-bit systems. If you need a 32-bit build, or a build for another platform, it should be up there on the release page under "Assets"—just be sure to get the "extended build").
+Once you have the code, you'll need install Hugo. For the time being, you should get version `0.59.0 (extended)`. You can download a tarball of the binary compiled for your system from Hugo's [releases page](https://github.com/gohugoio/hugo/releases/tag/v0.59.0). But here are direct links for [Windows](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_Windows-64bit.zip), [MacOS](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_macOS-64bit.tar.gz), and [Linux](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_Linux-64bit.tar.gz). (**Note:** These links are all for 64-bit systems. If you need a 32-bit build, or a build for another platform, it should be up there on the release page under "Assets"—just be sure to get the "extended build").
 
 **Linux or MacOS** users should extract the tarball and either move the binary to a directory in your `PATH` or add the directory you're in to your system's `$PATH` variable. If it is installed correctly, you should be able to see hugo's path by running `which hugo`, and running `hugo version` should print the version string. If both of those work, you're ready to start working with Hugo. 
 
