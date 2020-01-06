@@ -142,3 +142,17 @@ The USWDS includes several [components](https://designsystem.digital.gov/compone
 The theme templates are based on the [templates](https://designsystem.digital.gov/page-templates/) that ship with the USWDS. If anything looks odd after tweaking the templates, refer to these as a reference. The stock USWDS templates will also be useful as a reference when upgrading to future versions of the USWDS.
 
 For other USWDS-related matters, consult the documentation. If you get stuck or find a bug, you can [raise an issue on Github](https://github.com/uswds/uswds/issues/new) or talk to the team in the [#uswds-public Slack channel](https://chat.18f.gov/).
+
+## Getting Started with Local Development
+
+### Getting and Running Hugo
+
+You may want to run Hugo on your machine to do your development locally. For the time being, this requires  running version `0.59.0 (extended)`. You can download a tarball of the binary compiled for your system from Hugo's [releases page](https://github.com/gohugoio/hugo/releases/tag/v0.59.0). But here are direct links for [Windows](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_Windows-64bit.zip), [MacOS](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_macOS-64bit.tar.gz), and [Linux](https://github.com/gohugoio/hugo/releases/download/v0.59.0/hugo_extended_0.59.0_Linux-64bit.tar.gz). (**Note:** These links are all for 64-bit systems. If you need a 32-bit build, or a build for another platform, it should be up there on the release page under "Assets"—just be sure to get the "extended build").
+
+**Linux or MacOS** users should extract the tarball and either move the binary to a directory in your `PATH` or add the directory you're in to your system's `$PATH` variable. If it is installed correctly, you should be able to see hugo's path by running `which hugo`, and running `hugo version` should print the version string. If both of those work, you're ready to start working with Hugo. 
+
+If you're on **Windows**, Hugo's documentation has [step-by-step documentation](https://gohugo.io/getting-started/installing/#windows) for getting up and running. Hugo's docs cover the setup for [more technical](https://gohugo.io/getting-started/installing/#technical-users) and [less technical](https://gohugo.io/getting-started/installing/#less-technical-users) users, and for environments ranging from [Windows 10](https://gohugo.io/getting-started/installing/#for-windows-10-users) all the way back to [Windows 7](https://gohugo.io/getting-started/installing/#for-windows-7-and-8x-users).
+
+Once you have Hugo installed somewhere in your system's path, go to the directory where you've put the DTMO site's code and run `hugo serve --watch`. This will launch a development server that will rebuild the site every time you make a change.
+
+If you need to run multiple versions of Hugo (which you shouldn't for the time being, but may need to consider if/when you want to upgrade the version the site runs on), you may find this [blog post](https://www.neotericdesign.com/articles/2019/11/how-to-run-multiple-versions-of-hugo-on-macos-part-1-tarballs/) helpful.
