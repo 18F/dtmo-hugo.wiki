@@ -1,5 +1,3 @@
-# DTMO development guide
-
 Welcome to your new tech stack! Here are some notes on the core technologies to help you get up and running with the new tooling.
 
 ## Federalist, Github, and Deployment
