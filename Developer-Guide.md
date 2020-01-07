@@ -1,3 +1,5 @@
+# 🛑 This wiki is here for archival purposes only. Ongoing edits will be made in the [DTMO repo](https://github.com/defense-travel-management-office/dtmo-hugo/wiki/Developer-Guide) 🛑
+
 Welcome to your new tech stack! Here are some notes on the core technologies to help you get up and running with the new tooling.
 
 ## Contents
