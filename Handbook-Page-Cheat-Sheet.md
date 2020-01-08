@@ -10,7 +10,7 @@ layout: 'content'
 ---
 ```
 
-This is the front matter. It's required at the beginning of every page. It's only visible on the backend. The title description can be the same as the title. Update the date every time you update the page.
+This is the front matter. It's required at the beginning of every page, otherwise the side nav will break and the page won't be discoverable. It's only visible on the backend. The title description can be the same as the title. Update the date every time you update the page.
 
 # Title 
 
