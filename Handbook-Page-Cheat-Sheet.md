@@ -115,7 +115,7 @@ _Example: On the Dining handbook page, you might link to: GTCC (Government Trave
 - [Training 3](http://URL) 
 ```
 
-**Most links will likely go to TRAX.** <br/>
+Most links will go to TRAX. <br/>
 
 # Last updated
 
